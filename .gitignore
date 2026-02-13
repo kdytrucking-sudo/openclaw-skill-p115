@@ -1,0 +1,5 @@
+venv115/
+**/venv115/
+*.skill
+115-cookies.txt
+**/115-cookies.txt
